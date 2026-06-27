@@ -2,8 +2,6 @@
 
 This project analyzes an A/B test for an online student meal card top-up feature. It tests whether the new feature changes user engagement, measured by `pages_visited`, and shows how a browser-level data quality issue can hide the real treatment effect.
 
-The project is designed as a practical product analytics portfolio case for data analyst, product analyst, experimentation analyst, and data scientist roles in Australia and major US tech markets such as California and Seattle.
-
 ## What This Project Does
 
 - Loads a 100,000-row user-level A/B testing dataset.
